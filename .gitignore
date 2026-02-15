@@ -1,0 +1,12 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Test/sample files
+sample_input.sql
+sample_masked.sql
+sample_restored.sql
+
+# User-specific mapping data
+mapping.json
